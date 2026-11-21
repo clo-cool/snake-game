@@ -1,0 +1,25 @@
+body{
+    background-color: black;
+    text-align: center;
+}
+h1{
+    color:white;
+}
+
+canvas{
+    background-color: aqua;
+    border:3.5px;
+
+}
+button{
+    margin-top:15px;
+    background-color: rgb(245, 0, 212);
+    height: 60px;
+    font-size:25px;
+    border:none;
+}
+
+#score{
+    font-size:10px;
+    color:white;
+}
